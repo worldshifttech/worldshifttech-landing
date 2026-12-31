@@ -1,3 +1,10 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Where the money goes | World Shift Technologies",
+  description: "Four organizations working on AI accountability, and why they matter to World Shift Technologies.",
+};
+
 export default function ImpactPage() {
   return (
     <div className="min-h-screen" style={{ background: "#F4F2EE" }}>
