@@ -8,7 +8,7 @@ import "@/app/components/site/site.css";
 // The page Drew's NFC card opens. It is for people Drew has met, so search engines skip it.
 export const metadata: Metadata = {
   title: "Great meeting you",
-  description: "Save Drew's contact, get a starter file for your own AI assistant, and text when you want the next step.",
+  description: "Save Drew's contact, and text when you want help setting up your own AI assistant.",
   robots: { index: false, follow: true },
 };
 
@@ -77,9 +77,9 @@ export default function ConnectPage() {
         <section className="ws-cardnext">
           <h2>When you want the next step</h2>
           <p>
-            {showStarterFile && "The file gets you started. "}
-            When you want it shaped around your work, or want the same for people on your team, text
-            me.
+            {showStarterFile
+              ? "The file gets you started. When you want it shaped around your work, or want the same for people on your team, text me."
+              : "When you want your own assistant, shaped around your work, or want the same for people on your team, text me."}
           </p>
           <p className="ws-number">{site.phoneShown}</p>
           <Link href="/" className="ws-more">

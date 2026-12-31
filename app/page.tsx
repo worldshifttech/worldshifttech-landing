@@ -39,7 +39,9 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FACTS) }} />
       <section className="ws-hero">
         <div className="ws-herotext">
-          <h1>Learn to work with AI, one-on-one.</h1>
+          <h1>
+            Learn to work with AI, <span className="ws-keep">one-on-one.</span>
+          </h1>
           <p>{PITCH}</p>
           <div className="ws-actions">
             <TextLink message={HELLO} className="ws-btn">

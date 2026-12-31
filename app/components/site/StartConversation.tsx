@@ -16,9 +16,11 @@ export default function StartConversation() {
         <div className="ws-stack">
           <h2 id="talk-title">Start a conversation</h2>
           <p>
-            Pick the one that sounds like you. It opens a text to me, and you can change the words
-            before you send it.
+            Pick the one that sounds like you. On your phone it opens a text to me, and you can
+            change the words before you send it. On a computer it copies them.
           </p>
+        </div>
+        <div className="ws-reach">
           <p className="ws-number">{site.phoneShown}</p>
           <p className="ws-ways">
             <a href={site.calendar} target="_blank" rel="noopener noreferrer">
