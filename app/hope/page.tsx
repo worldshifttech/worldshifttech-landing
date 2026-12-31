@@ -45,7 +45,7 @@ export default function HopePage() {
       </section>
 
       <section className="ws-white" aria-label="Why I'm hopeful">
-        <div className="ws-wrap ws-split">
+        <div className="ws-wrap ws-split ws-tops">
           <div className="ws-stack">
             <h2>What worries me</h2>
             <p>
