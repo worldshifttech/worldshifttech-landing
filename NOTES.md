@@ -1,4 +1,34 @@
-﻿Last session: 91
+Last session: 92
+
+## Session 92 (December 30, 2026): new public site, built around Drew
+
+Ask (Drew, by voice): a full build with the World Shift Tech team, for marketing, the NFC card and starting
+conversations. Pages with good content stay up, in a directory people and AI can both read, with SEO unharmed.
+The team decides the details.
+
+What changed
+- New shared look in `app/components/site/` (`SiteShell`, `StartConversation`, `TextLink`, `CopyButton`, `site.css`).
+  All rules sit under `.ws`, so admin, client pages and the older pages are untouched.
+- `lib/site.ts` holds every setting: number, email, LinkedIn, the settled pitch, the starter file switch, the giving line.
+- New: `/` (rewritten), `/teams`, `/hope`, `/library`, `/connect` (rewritten; the page the NFC card opens),
+  `/sitemap.xml`, `/robots.txt`, `/llms.txt`, a share picture (`public/share.png`), a photo in the contact card.
+- `lib/library.ts` lists every page once; the Library, sitemap and llms.txt read it. Add new pages there.
+- `/clickup`, `/ai-agent-setup`, `/your-team-and-ai`, `/operational-tools` (and example), `/case-studies/*` keep their
+  address and wording. `/impact` keeps its address but isn't listed, because Drew hasn't confirmed the giving.
+- `/meet` and `/audit` now lead to the homepage (temporary redirects). Their code is still here.
+
+Team decisions
+- Strategist: the homepage speaks to one person; `/teams` carries the company offer. ClickUp stays one tap away,
+  because that is how several people have found Drew.
+- Marketing and SEO (no hub role exists, covered in the session): one clear title and description per page, no
+  site-wide canonical, structured facts on the homepage, real link text. `llms.txt` is a courtesy; studies in 2026
+  found AI tools rarely read it, so the Library page and sitemap do the real work.
+- UX/UI: navy is for words, teal for fills (Drew's rule). A text is the first way to reach Drew, so message
+  bubbles are the site's one repeated picture.
+- CIO: no form and no new data collected. Privacy and terms wording untouched; it still describes the old quiz.
+
+Still off: the starter file (`starterFile.confirmed` in `lib/site.ts`), the giving line (`giving`).
+Way back: revert this session's merge commit on `main`.
 
 ## 2026-11-20: CI now tests on the same Node major as production
 

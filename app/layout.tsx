@@ -10,12 +10,20 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "World Shift Technologies — Responsible AI & Systems Solutions",
+  metadataBase: new URL("https://worldshifttech.com"),
+  title: "World Shift Technologies | Learn to work with AI, one-on-one",
   description:
-    "I audit how SMBs use AI and design lean AI solutions and systems, putting people before technology. A portion of every project goes into verified environmental programs.",
+    "Drew Griffiths sits down with people one-on-one and helps them set up their own AI assistant. For one person, or a whole team, one at a time. Denver, Colorado.",
   icons: {
     icon: "/wst-icon.svg",
   },
+  // The picture people see when a link is shared. Each page's own title and description go with it.
+  openGraph: {
+    type: "website",
+    siteName: "World Shift Technologies",
+    images: [{ url: "/share.png", width: 1200, height: 630, alt: "Drew Griffiths, World Shift Technologies" }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
