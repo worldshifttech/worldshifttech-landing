@@ -137,8 +137,8 @@ export default function Home() {
           <div className="ws-stack">
             <p>
               I&apos;ve been an operations consultant since 2018. I&apos;ve been part of many teams,
-              helped set up how they work, and trained the people doing it. I live in Denver,
-              Colorado.
+              helped set up how they work, and trained the people doing it. I&apos;m based in
+              Denver, Colorado.
             </p>
             <p>
               I use as little AI as it takes to do the job well, and I want the person using it to

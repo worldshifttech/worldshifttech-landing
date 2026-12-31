@@ -7,7 +7,7 @@ import "@/app/components/site/site.css";
 
 // The page Drew's NFC card opens. It is for people Drew has met, so search engines skip it.
 export const metadata: Metadata = {
-  title: "Great meeting you",
+  title: "Great meeting you | Drew Griffiths, World Shift Technologies",
   description: "Save Drew's contact, and text when you want help setting up your own AI assistant.",
   robots: { index: false, follow: true },
 };

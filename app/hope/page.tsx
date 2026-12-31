@@ -5,7 +5,7 @@ import StartConversation from "@/app/components/site/StartConversation";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "You can't stop AI. You can still have hope.",
+  title: "You can't stop AI. You can still have hope. | World Shift Technologies",
   description:
     "Why Drew Griffiths is hopeful about AI, and three things anyone can try this week to use it and stay in charge.",
   alternates: { canonical: "/hope" },

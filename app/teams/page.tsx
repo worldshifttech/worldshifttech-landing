@@ -7,7 +7,7 @@ import TextLink from "@/app/components/site/TextLink";
 const HELLO = "Hi Drew, I'm thinking about help for my team. This is ";
 
 export const metadata: Metadata = {
-  title: "For a team",
+  title: "AI help for a team, one person at a time | World Shift Technologies",
   description:
     "You choose who on your team should get help with AI. Drew meets with each of them, one at a time, and sets something up that fits how they work.",
   alternates: { canonical: "/teams" },
