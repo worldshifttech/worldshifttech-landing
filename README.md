@@ -2,7 +2,7 @@ Curriculum content files are in /content/curriculum/ — read them directly, do 
 
 # World Shift Technologies — Landing App
 
-Next.js marketing site at worldshifttech.com. Personalized front door: visitors answer 4 questions, Claude generates a custom page based on Drew's case study library.
+Next.js marketing site at worldshifttech.com, built around Drew since Session 92 (December 30, 2026): `/`, `/teams`, `/hope`, `/library` and `/connect` (the page Drew's NFC card opens). Settings live in `lib/site.ts`; the list of pages worth reading lives in `lib/library.ts`. The older personalized front door (`/meet`, `/for-you`) and the audit wizard are no longer offered: `/meet` and `/audit` lead to the homepage.
 
 **Companion docs — read these before touching copy or design:**
 - `CLAUDE.md` — project bible (brand, positioning, messaging, architecture, what NOT to do)

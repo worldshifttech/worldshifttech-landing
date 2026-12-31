@@ -27,8 +27,11 @@ Team decisions
   bubbles are the site's one repeated picture.
 - CIO: no form and no new data collected. Privacy and terms wording untouched; it still describes the old quiz.
 
+Live since December 30, 2026 (Drew: "it doesn't need to come through me to approve"). Checked in Chrome at 360 to 1440 wide,
+every internal link followed. Not yet tried on a real phone: Save my contact and the text buttons.
+
 Still off: the starter file (`starterFile.confirmed` in `lib/site.ts`), the giving line (`giving`).
-Way back: revert this session's merge commit on `main`.
+Way back: `git revert -m 1 efca238` on `main`, or roll back in Vercel.
 
 ## 2026-11-20: CI now tests on the same Node major as production
 
