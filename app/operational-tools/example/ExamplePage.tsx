@@ -11,7 +11,7 @@ export default function ExamplePage() {
       lead={
         <div>
           <h1>Pick a dashboard</h1>
-          <p>Five kinds of work, and a dashboard made to fit each one. Everything in them is made up.</p>
+          <p>Five kinds of business, and a working dashboard for each. The companies and the numbers are made up.</p>
         </div>
       }
       talk={(message) => (

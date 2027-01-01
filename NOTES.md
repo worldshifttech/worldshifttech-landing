@@ -1,21 +1,19 @@
 Last session: 94
 
-## Session 94 (January 1, 2027): a game menu of example dashboards
+## Session 94 (January 1, 2027): working dashboards for each industry, with the game built in
 
-**On the branch `claude/dashboard-menu`. Not live until Drew has seen it and said yes.**
+**On the branch `claude/industry-dashboards`. Not live until Drew has seen it and said yes.**
 
-Ask (Drew, by voice, after playing Session 93): more of a game menu, with different types of dashboards, for the small and
-mid-size businesses Drew has worked with: distribution, marketing, engineers, web designers, managed services. No bakery.
+Ask (Drew, by voice, after playing Session 93): "gamify dashboards for those industries": distribution, marketing,
+engineers, web designers, managed services. A first try on `claude/dashboard-menu` was five picture puzzles. Drew: "I think there was a
+miscommunication. I wanted dashboards for those industries." So these are dashboards somebody could work from.
 
-What changed on `/operational-tools/example`
-- It opens on a menu of five dashboards plus "Make your own". An unplayed board plays itself in the preview.
-- Each board is a different kind: a loading dock you can see into, a week of pieces, a drawing that fills in, a client's
-  page with notes on it, and a map of offices. Three markers on the picture, settled in any order. Cleared boards stay
-  cleared on the menu until a reload.
-- `boards.ts` holds every word and number (it replaces `people.ts`), `Art.tsx` the drawings (it replaces `Scenes.tsx`).
-- Kept from Session 93: no points, ranks or wrong answers; time back; one thing per board the assistant isn't sure about.
-- Nothing in the boards may look like a real client: no real names, processes or numbers.
-
+- `distribution/` is the first: orders (sort, search, filter, move along), trucks, stock, team, one order opened up, undo.
+  `data.ts` holds the sample day and every rule; every number is worked out from the same lists.
+- The game: a team level with a prize the team chose, a streak of on-time days, three goals for today, points for real
+  work (a truck leaving on time, a problem fixed, a reorder, an order loaded). Nobody is ranked. "Say thanks" is free.
+- The menu stays. The other four join `READY` in `Play.tsx` once built, and the menu then opens first.
+- Nothing in any dashboard may look like a real client: no real names, processes or numbers.
 
 ## Session 93 (December 31, 2026): the example client dashboard plays like a small game
 
