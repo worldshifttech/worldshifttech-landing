@@ -88,34 +88,36 @@ function Dock({ done }: ArtProps) {
   );
 }
 
+/* The pieces in the marketing week */
+const Post = ({ tone }: { tone: string }) => (
+  <><rect width="132" height="128" rx="14" fill={tone} /><path d="M24 34h84q10 0 10 10v28q0 10-10 10H62L44 98V82H24q-10 0-10-10V44q0-10 10-10z" fill="#fff" /><path d="M30 50h70M30 65h46" stroke={tone} strokeWidth="7" strokeLinecap="round" /></>
+);
+const Mail = ({ tone }: { tone: string }) => (
+  <><rect width="132" height="128" rx="14" fill={tone} /><path d="M20 38h92v60H20z" fill="#fff" /><path d="m20 38 46 34 46-34" fill="none" stroke={tone} strokeWidth="6" /></>
+);
+const Mug = ({ x = 66, y = 90, k = 1 }: { x?: number; y?: number; k?: number }) => (
+  <g transform={`translate(${x} ${y}) scale(${k})`}>
+    <path d="M20-38q24-2 22 16-2 16-24 16" fill="none" stroke="#fff6ea" strokeWidth="8" />
+    <path d="M-26-46h52l-5 46q-21 8-42 0z" fill="#fff6ea" /><path d="M-25-30h50l-2 14h-46z" fill="#ffb84d" />
+    <path d="M-10-56q-8-10 0-20M8-56q-8-10 0-20" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" opacity=".7" />
+  </g>
+);
+const Photo = ({ tone }: { tone: string }) => (
+  <><rect width="132" height="128" rx="14" fill={tone} /><path d="M0 96h132v18q0 14-14 14H14q-14 0-14-14z" fill="#000" opacity=".16" /><Mug /></>
+);
+const Film = () => (
+  <><rect width="132" height="128" rx="14" fill="#47307f" /><path d="M36 128V98q0-22 30-22t30 22v30z" fill="#ff8f6b" /><circle cx="66" cy="54" r="21" fill="#c98d66" /><path d="M44 54q-2-28 22-28t22 28q-6-14-22-15-16 1-22 15z" fill="#2a1a22" /><path d="M59 62q7 6 14 0" fill="none" stroke="#3a1c14" strokeWidth="3" strokeLinecap="round" /><rect x="14" y="100" width="104" height="19" rx="6" fill="#1f1440" /><path d="M24 110h50M82 110h26" stroke="#fff" strokeWidth="5" strokeLinecap="round" /></>
+);
+const Poster = () => (
+  <><rect width="132" height="128" rx="14" fill="#e4572e" /><circle cx="66" cy="66" r="46" fill="#ffb84d" /><Mug y={100} k={1.25} /></>
+);
+const Wait = ({ children }: { children: React.ReactNode }) => (
+  <><rect x="2" y="2" width="128" height="124" rx="13" fill="#fff" stroke="#b49bdc" strokeWidth="3.5" strokeDasharray="9 7" /><g fill="none" stroke="#c9b8e6" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round">{children}</g></>
+);
+
 /* Marketing: the week on one wall */
 function Week({ done }: ArtProps) {
   const col = (i: number) => 26 + i * 151;
-  const Post = ({ tone }: { tone: string }) => (
-    <><rect width="132" height="128" rx="14" fill={tone} /><path d="M24 34h84q10 0 10 10v28q0 10-10 10H62L44 98V82H24q-10 0-10-10V44q0-10 10-10z" fill="#fff" /><path d="M30 50h70M30 65h46" stroke={tone} strokeWidth="7" strokeLinecap="round" /></>
-  );
-  const Mail = ({ tone }: { tone: string }) => (
-    <><rect width="132" height="128" rx="14" fill={tone} /><path d="M20 38h92v60H20z" fill="#fff" /><path d="m20 38 46 34 46-34" fill="none" stroke={tone} strokeWidth="6" /></>
-  );
-  const Mug = ({ x = 66, y = 90, k = 1 }: { x?: number; y?: number; k?: number }) => (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <path d="M20-38q24-2 22 16-2 16-24 16" fill="none" stroke="#fff6ea" strokeWidth="8" />
-      <path d="M-26-46h52l-5 46q-21 8-42 0z" fill="#fff6ea" /><path d="M-25-30h50l-2 14h-46z" fill="#ffb84d" />
-      <path d="M-10-56q-8-10 0-20M8-56q-8-10 0-20" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" opacity=".7" />
-    </g>
-  );
-  const Photo = ({ tone }: { tone: string }) => (
-    <><rect width="132" height="128" rx="14" fill={tone} /><path d="M0 96h132v18q0 14-14 14H14q-14 0-14-14z" fill="#000" opacity=".16" /><Mug /></>
-  );
-  const Film = () => (
-    <><rect width="132" height="128" rx="14" fill="#47307f" /><path d="M36 128V98q0-22 30-22t30 22v30z" fill="#ff8f6b" /><circle cx="66" cy="54" r="21" fill="#c98d66" /><path d="M44 54q-2-28 22-28t22 28q-6-14-22-15-16 1-22 15z" fill="#2a1a22" /><path d="M59 62q7 6 14 0" fill="none" stroke="#3a1c14" strokeWidth="3" strokeLinecap="round" /><rect x="14" y="100" width="104" height="19" rx="6" fill="#1f1440" /><path d="M24 110h50M82 110h26" stroke="#fff" strokeWidth="5" strokeLinecap="round" /></>
-  );
-  const Poster = () => (
-    <><rect width="132" height="128" rx="14" fill="#e4572e" /><circle cx="66" cy="66" r="46" fill="#ffb84d" /><Mug y={100} k={1.25} /></>
-  );
-  const Wait = ({ children }: { children: React.ReactNode }) => (
-    <><rect x="2" y="2" width="128" height="124" rx="13" fill="#fff" stroke="#b49bdc" strokeWidth="3.5" strokeDasharray="9 7" /><g fill="none" stroke="#c9b8e6" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round">{children}</g></>
-  );
   return (
     <>
       <path d="M0 0h800v520H0z" fill="#6a46b5" />
