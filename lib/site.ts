@@ -4,10 +4,9 @@
 // The starter file still waits on Drew, so it shows in a draft and stays hidden on the live site.
 export const isDraft = process.env.VERCEL_ENV !== "production";
 
+// No phone number anywhere in this file or on the site (Drew, Dec 31, 2026). This repository is public.
 export const site = {
   url: "https://worldshifttech.com",
-  phoneShown: "720-808-1315",
-  phoneDial: "+17208081315",
   email: "drew@worldshifttech.com",
   calendar: "https://calendly.com/fractionalbusinesscompanion/wst",
   mysticArtificer: "https://mysticartificer.com",

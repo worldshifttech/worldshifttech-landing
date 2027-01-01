@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import SiteShell from "@/app/components/site/SiteShell";
 import StartConversation from "@/app/components/site/StartConversation";
-import TextLink from "@/app/components/site/TextLink";
+import EmailLink from "@/app/components/site/EmailLink";
 import { PITCH, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -20,7 +20,6 @@ const FACTS = {
   image: `${site.url}/Drew_Headshot.jpg`,
   description:
     "Drew Griffiths teaches people and teams to work with AI, one-on-one, and sets up AI assistants, Team Brains and small custom tools.",
-  telephone: "+1-720-808-1315",
   email: site.email,
   address: { "@type": "PostalAddress", addressLocality: "Denver", addressRegion: "CO", addressCountry: "US" },
   founder: {
@@ -44,12 +43,12 @@ export default function Home() {
           </h1>
           <p>{PITCH}</p>
           <div className="ws-actions">
-            <TextLink message={HELLO} className="ws-btn">
-              Text me
-            </TextLink>
-            <a href={site.calendar} target="_blank" rel="noopener noreferrer" className="ws-btn ws-line">
+            <a href={site.calendar} target="_blank" rel="noopener noreferrer" className="ws-btn">
               Book a call
             </a>
+            <EmailLink message={HELLO} className="ws-btn ws-line">
+              Email me
+            </EmailLink>
           </div>
         </div>
         <div className="ws-face">

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { isDraft, site } from "@/lib/site";
-import TextLink from "./TextLink";
+import EmailLink from "./EmailLink";
 import "./site.css";
 
 const PAGES = [
@@ -40,9 +40,9 @@ export default function SiteShell({
             ))}
           </nav>
           <div className="ws-navtext">
-            <TextLink message={hello} className="ws-btn ws-small">
-              Text me
-            </TextLink>
+            <EmailLink message={hello} className="ws-btn ws-small">
+              Email me
+            </EmailLink>
           </div>
         </div>
       </header>

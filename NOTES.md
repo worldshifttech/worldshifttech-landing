@@ -7,7 +7,7 @@ conversations. Pages with good content stay up, in a directory people and AI can
 The team decides the details.
 
 What changed
-- New shared look in `app/components/site/` (`SiteShell`, `StartConversation`, `TextLink`, `CopyButton`, `site.css`).
+- New shared look in `app/components/site/` (`SiteShell`, `StartConversation`, `EmailLink`, `CopyButton`, `site.css`).
   All rules sit under `.ws`, so admin, client pages and the older pages are untouched.
 - `lib/site.ts` holds every setting: number, email, LinkedIn, the settled pitch, the starter file switch, the giving line.
 - New: `/` (rewritten), `/teams`, `/hope`, `/library`, `/connect` (rewritten; the page the NFC card opens),
@@ -29,6 +29,9 @@ Team decisions
 
 Live since December 30, 2026 (Drew: "it doesn't need to come through me to approve"). Checked in Chrome at 360 to 1440 wide,
 every internal link followed. Not yet tried on a real phone: Save my contact and the text buttons.
+
+December 31, 2026: Drew asked for their phone number to come off the site. Buttons that opened a text now open an
+email or the booking page, and the saved contact has no number. Don't put a number back in this public repository.
 
 Still off: the starter file (`starterFile.confirmed` in `lib/site.ts`), the giving line (`giving`).
 Way back: `git revert -m 1 efca238` on `main`, or roll back in Vercel.

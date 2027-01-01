@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import TextLink from "@/app/components/site/TextLink";
+import EmailLink from "@/app/components/site/EmailLink";
 import { isDraft, PITCH, showStarterFile, site } from "@/lib/site";
 import "@/app/components/site/site.css";
 
 // The page Drew's NFC card opens. It is for people Drew has met, so search engines skip it.
 export const metadata: Metadata = {
   title: "Great meeting you | Drew Griffiths, World Shift Technologies",
-  description: "Save Drew's contact, and text when you want help setting up your own AI assistant.",
+  description: "Save Drew's contact, and email when you want help setting up your own AI assistant.",
   robots: { index: false, follow: true },
 };
 
@@ -62,9 +62,9 @@ export default function ConnectPage() {
             <h2>Keep in touch</h2>
           )}
           <div className="ws-two">
-            <TextLink message={HELLO} className="ws-btn ws-line">
-              Text Drew
-            </TextLink>
+            <EmailLink message={HELLO} className="ws-btn ws-line">
+              Email Drew
+            </EmailLink>
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="ws-btn ws-line">
               LinkedIn
             </a>
@@ -78,10 +78,12 @@ export default function ConnectPage() {
           <h2>When you want the next step</h2>
           <p>
             {showStarterFile
-              ? "The file gets you started. When you want it shaped around your work, or want the same for people on your team, text me."
-              : "When you want your own assistant, shaped around your work, or want the same for people on your team, text me."}
+              ? "The file gets you started. When you want it shaped around your work, or want the same for people on your team, email me."
+              : "When you want your own assistant, shaped around your work, or want the same for people on your team, email me."}
           </p>
-          <p className="ws-number">{site.phoneShown}</p>
+          <p className="ws-number">
+            <a href={`mailto:${site.email}`}>{site.email}</a>
+          </p>
           <Link href="/" className="ws-more">
             See what I do
           </Link>
