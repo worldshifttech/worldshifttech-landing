@@ -48,7 +48,7 @@ export const PEOPLE: Person[] = [
       },
       {
         title: "Van 2 is 12 loaves short",
-        found: "The rye came out light this morning. I worked out two ways to handle it, and wrote the note to the shops for each.",
+        found: "There isn't enough rye this morning. I worked out two ways to handle it, and wrote the note to the shops for each.",
         usual: 30,
         choices: [
           { label: "Share it out evenly", after: "Every shop gets some rye, and they all know before they open." },
@@ -57,7 +57,7 @@ export const PEOPLE: Person[] = [
       },
       {
         title: "Van 3's first stop is upset",
-        found: "The café says you've shorted them three times. I found two.",
+        found: "The café says three of their orders came up short. I found two.",
         unsure: "I'm not sure about the third. The slip is smudged, so this one needs you.",
         usual: 35,
         choices: [
