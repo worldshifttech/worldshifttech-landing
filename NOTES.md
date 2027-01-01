@@ -2,7 +2,8 @@ Last session: 93
 
 ## Session 93 (December 31, 2026): the example client dashboard plays like a small game
 
-**On the branch `claude/example-dashboard-game`. Not live until Drew has seen it and said yes.**
+Live since January 1, 2027, on Drew's yes. Played in Chrome at phone and computer widths, not yet on a real phone.
+Way back: `git revert -m 1` the merge "Example dashboard game live" on `main`, or roll back in Vercel.
 
 Ask (Drew, by voice): make the example client dashboard more gamified, so it shows "that what can be created is
 exactly what people need for their tools". Research first on what gives people hope about AI.
