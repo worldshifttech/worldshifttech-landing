@@ -16,7 +16,7 @@ In Drew's words: "${PITCH}"
 
 What Drew sets up: a personal AI assistant, a Team Brain (one place where a team's work, how-tos and decisions live, so people and their AI can both find them), and small custom apps and connections between tools.
 
-Reach Drew: text ${site.phoneShown}, email ${site.email}, or LinkedIn ${site.linkedin}
+Reach Drew: email ${site.email}, or LinkedIn ${site.linkedin}
 
 ## To read
 ${list(GUIDES)}

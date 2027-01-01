@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteShell from "@/app/components/site/SiteShell";
 import StartConversation from "@/app/components/site/StartConversation";
-import TextLink from "@/app/components/site/TextLink";
+import EmailLink from "@/app/components/site/EmailLink";
 
 const HELLO = "Hi Drew, I'm thinking about help for my team. This is ";
 
@@ -46,9 +46,9 @@ export default function TeamsPage() {
             something up that fits how they work.
           </p>
           <div className="ws-actions">
-            <TextLink message={HELLO} className="ws-btn ws-light">
-              Text me about your team
-            </TextLink>
+            <EmailLink message={HELLO} className="ws-btn ws-light">
+              Email me about your team
+            </EmailLink>
           </div>
         </div>
       </section>

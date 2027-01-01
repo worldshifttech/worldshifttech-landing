@@ -50,7 +50,7 @@
 .ws-said:empty { display: none; }
 .ws-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .ws-actions .ws-said { flex-basis: 100%; order: 9; }
-.ws-number { font-size: 26px; font-weight: 500; }
+.ws-number { font-size: 20px; font-weight: 500; overflow-wrap: anywhere; }
 
 /* Message bubbles: the way every conversation here starts */
 .ws-bubble { display: block; width: fit-content; max-width: 34em !important; padding: 14px 20px !important; border-radius: 22px; text-decoration: none; }
