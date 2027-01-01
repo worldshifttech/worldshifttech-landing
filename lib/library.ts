@@ -39,8 +39,8 @@ export const SERVICES: Entry[] = [
   },
   {
     path: "/operational-tools/example",
-    title: "An example client dashboard",
-    about: "Play a few minutes of someone's day with a tool made for them. Made-up people and numbers.",
+    title: "Example dashboards you can play",
+    about: "Distribution, marketing, engineering, web design and managed services. Made-up companies and numbers.",
   },
 ];
 

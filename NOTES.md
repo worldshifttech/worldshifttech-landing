@@ -1,4 +1,21 @@
-Last session: 93
+Last session: 94
+
+## Session 94 (January 1, 2027): a game menu of example dashboards
+
+**On the branch `claude/dashboard-menu`. Not live until Drew has seen it and said yes.**
+
+Ask (Drew, by voice, after playing Session 93): more of a game menu, with different types of dashboards, for the small and
+mid-size businesses Drew has worked with: distribution, marketing, engineers, web designers, managed services. No bakery.
+
+What changed on `/operational-tools/example`
+- It opens on a menu of five dashboards plus "Make your own". An unplayed board plays itself in the preview.
+- Each board is a different kind: a loading dock you can see into, a week of pieces, a drawing that fills in, a client's
+  page with notes on it, and a map of offices. Three markers on the picture, settled in any order. Cleared boards stay
+  cleared on the menu until a reload.
+- `boards.ts` holds every word and number (it replaces `people.ts`), `Art.tsx` the drawings (it replaces `Scenes.tsx`).
+- Kept from Session 93: no points, ranks or wrong answers; time back; one thing per board the assistant isn't sure about.
+- Nothing in the boards may look like a real client: no real names, processes or numbers.
+
 
 ## Session 93 (December 31, 2026): the example client dashboard plays like a small game
 

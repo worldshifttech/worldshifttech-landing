@@ -275,11 +275,11 @@ export default function OperationalToolsPage() {
           >
             <div>
               <p className="text-white font-light text-lg mb-1">
-                Try a tool made for one person.
+                Play an example dashboard.
               </p>
               <p className="text-white/70 text-sm leading-relaxed">
-                Run a few minutes of someone&apos;s day with a dashboard made for them. The people
-                and the numbers are made up.
+                Five kinds of work, and a dashboard made to fit each one. Everything in them is made
+                up.
               </p>
             </div>
             <Link

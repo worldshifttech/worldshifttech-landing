@@ -9,12 +9,9 @@ export default function ExamplePage() {
   return (
     <Play
       lead={
-        <div className="ws-stack">
-          <h1>A tool made for one person</h1>
-          <p>
-            Pick someone and run a few minutes of their day. Each tool starts with what that person
-            said gets in their way. The people, the companies and the numbers are made up.
-          </p>
+        <div>
+          <h1>Pick a dashboard</h1>
+          <p>Five kinds of work, and a dashboard made to fit each one. Everything in them is made up.</p>
         </div>
       }
       talk={(message) => (
