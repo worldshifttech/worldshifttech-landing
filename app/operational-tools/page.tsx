@@ -275,11 +275,11 @@ export default function OperationalToolsPage() {
           >
             <div>
               <p className="text-white font-light text-lg mb-1">
-                See what a client would actually see.
+                Try a tool made for one person.
               </p>
               <p className="text-white/70 text-sm leading-relaxed">
-                A sample dashboard built from representative data, the kind of KPI and progress
-                view I build on top of your existing tools.
+                Run a few minutes of someone&apos;s day with a dashboard made for them. The people
+                and the numbers are made up.
               </p>
             </div>
             <Link

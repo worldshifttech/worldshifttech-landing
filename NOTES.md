@@ -1,4 +1,30 @@
-Last session: 92
+Last session: 93
+
+## Session 93 (December 31, 2026): the example client dashboard plays like a small game
+
+**On the branch `claude/example-dashboard-game`. Not live until Drew has seen it and said yes.**
+
+Ask (Drew, by voice): make the example client dashboard more gamified, so it shows "that what can be created is
+exactly what people need for their tools". Research first on what gives people hope about AI.
+
+What changed
+- `/operational-tools/example` is rewritten: pick one of three made-up people, make three short decisions, watch the
+  place change, spend the time you got back. Then "Now make one for you": three taps make a sketch, and the email button
+  carries what the visitor picked. Nothing is saved or sent by the page.
+- `people.ts` holds every word and number, `Scenes.tsx` the drawings (SVG, no image files), `Play.tsx` the game,
+  `play.module.css` the look. No new packages. The page now uses `SiteShell`.
+- The Library line and the card on `/operational-tools` that lead here were reworded to match.
+
+Team decisions, and the research behind them
+- Game designer: no points, ranks, streaks or wrong answers, because this is somebody's work. Progress is in that
+  person's own terms (vans, warm homes, Saturday). The prize is time, and the visitor spends it.
+- Strategist: each tool opens with what the person said gets in their way, so the fit is the first thing seen.
+- Content writer: every result says who it helped. One decision in each story is one the assistant isn't sure about.
+- UX/UI: one thing on the screen at a time, two choices each, three colour worlds. Everyday people and places, no robots.
+- Sources: Pew, Dec 9, 2026 (60% want more control over AI in their lives); Anthropic's interviews with 81,000 people,
+  2026 (time and less mental load among the top hopes, unreliability the top fear); Elon University, Oct 13, 2026 (52% of
+  workers want training on AI's limits); a 2024 review of gamified learning (people connecting had the largest effect).
+
 
 ## Session 92 (December 30, 2026): new public site, built around Drew
 
