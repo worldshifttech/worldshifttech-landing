@@ -29,6 +29,10 @@ export const site = {
 
 export const showStarterFile = site.starterFile.confirmed || isDraft;
 
-// The settled pitch, in Drew's words (Dec 29, 2026). Do not reword it.
+// Drew's headline, in Drew's words (Jan 1, 2027). Do not reword it.
+export const HEADLINE = "I help teams build good AI practices, with a human-first approach.";
+
+// How Drew works, for the card page and AI assistants. Never write "one-on-one": Drew says it aloud
+// but doesn't want to read it.
 export const PITCH =
-  "I sit down with people one-on-one and help them set up their own AI assistant, like a coworker that knows how they work. It's not there to automate anyone out. Sometimes that's one person, and sometimes it's a whole team, one at a time.";
+  "I sit down with each person on a team and help them set up their own AI assistant, like a coworker that knows how they work. It's not there to automate anyone out.";

@@ -25,8 +25,8 @@ export default function LibraryPage() {
           <h1>The library</h1>
           <p>
             I&apos;m Drew Griffiths. World Shift Technologies is my business in Denver, Colorado. I
-            teach people and teams to work with AI, one-on-one, and I build small tools. My guides,
-            services and examples of my work are all here.
+            help teams build good AI practices, with a human-first approach, and I build small tools.
+            My guides, services and examples of my work are all here.
           </p>
         </div>
       </section>

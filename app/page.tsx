@@ -4,7 +4,7 @@ import Link from "next/link";
 import SiteShell from "@/app/components/site/SiteShell";
 import StartConversation from "@/app/components/site/StartConversation";
 import EmailLink from "@/app/components/site/EmailLink";
-import { PITCH, site } from "@/lib/site";
+import { HEADLINE, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -19,7 +19,7 @@ const FACTS = {
   logo: `${site.url}/World_shift_tech_LOGO_PRIMARY.png`,
   image: `${site.url}/Drew_Headshot.jpg`,
   description:
-    "Drew Griffiths teaches people and teams to work with AI, one-on-one, and sets up AI assistants, Team Brains and small custom tools.",
+    "Drew Griffiths helps teams build good AI practices, with a human-first approach, and sets up AI assistants, Team Brains and small custom tools.",
   email: site.email,
   address: { "@type": "PostalAddress", addressLocality: "Denver", addressRegion: "CO", addressCountry: "US" },
   founder: {
@@ -38,14 +38,12 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FACTS) }} />
       <section className="ws-hero">
         <div className="ws-herotext">
-          <h1>
-            Let&apos;s get some good <span className="ws-keep">out of AI.</span>
-          </h1>
+          <h1>{HEADLINE}</h1>
           <p>
-            You don&apos;t have to love AI to work with it. I&apos;ll help you use it in a way
-            that&apos;s good for you and the people around you.
+            AI isn&apos;t going anywhere, and nobody can turn it off. What you can do is build on
+            what you&apos;re already good at, so you can keep up and be part of a world that uses AI
+            every day.
           </p>
-          <p>{PITCH}</p>
           <div className="ws-actions">
             <a href={site.calendar} target="_blank" rel="noopener noreferrer" className="ws-btn">
               Book a call
@@ -57,23 +55,50 @@ export default function Home() {
         </div>
         <div className="ws-face">
           <Image src="/Drew_Headshot.jpg" alt="Drew Griffiths, smiling, in a dark flat cap" width={829} height={829} priority />
-          <p className="ws-bubble ws-theirs">Hi, I&apos;m Drew. What fills up your week?</p>
+          <p className="ws-bubble ws-theirs">Hi, I&apos;m Drew. What fills up your team&apos;s week?</p>
+        </div>
+      </section>
+
+      <section className="ws-soft" aria-labelledby="practices-title">
+        <div className="ws-wrap ws-split ws-tops">
+          <h2 id="practices-title">What good practices look like</h2>
+          <ul className="ws-fit">
+            <li>
+              <strong>Start with the work.</strong> We look at what fills your team&apos;s day before
+              we pick a tool.
+            </li>
+            <li>
+              <strong>Use as little as the job needs.</strong> Some jobs don&apos;t need AI at all.
+            </li>
+            <li>
+              <strong>People make the calls.</strong> AI can write the draft. Someone on your team
+              decides what happens to it.
+            </li>
+            <li>
+              <strong>Check what it tells you.</strong> AI can sound certain and be wrong.
+            </li>
+            <li>
+              <strong>Take it a little at a time.</strong> The tools will change again, and your team
+              will be able to tell which changes matter.
+            </li>
+          </ul>
         </div>
       </section>
 
       <section className="ws-white" aria-labelledby="assistant-title">
         <div className="ws-wrap ws-split">
           <div className="ws-stack">
-            <h2 id="assistant-title">Your own assistant</h2>
+            <h2 id="assistant-title">An assistant for each person</h2>
             <p>
-              We start with how you work: what fills your day, what you wait on, and where things
-              get lost. Then we set up an assistant that knows all that.
+              I sit down with each person on your team. They show me how they work, what they wait on
+              and where things get lost. Then we set up an assistant around that, so it works with
+              them like a coworker.
             </p>
             <p>
-              You learn it by doing your real work with it. How to tell it what you want, where it
-              can find answers, and which decisions stay with you.
+              They practice on their real work: how to tell it what they want, and where it can find
+              answers.
             </p>
-            <p>AI tools keep changing, so you also learn how to keep yours running.</p>
+            <p>It&apos;s not there to automate anyone out.</p>
           </div>
           <figure className="ws-chat">
             <p className="ws-bubble ws-mine">What am I waiting on before Friday?</p>
@@ -125,8 +150,8 @@ export default function Home() {
             in building things that help enhance and support the mind.
           </blockquote>
           <p>
-            AI has done some bad, and it isn&apos;t going anywhere. I still have hope, because it can
-            do a lot of good too. I&apos;m going to see that the good outshines the bad.
+            AI has done some bad, and it can do a lot of good. I&apos;m going to see that the good
+            outshines the bad, and I&apos;d like your team to be part of that.
           </p>
           <Link href="/hope" className="ws-more">
             Read about hope and AI, with three things to try
@@ -144,8 +169,8 @@ export default function Home() {
               Denver, Colorado.
             </p>
             <p>
-              I use as little AI as it takes to do the job well, and I want the person using it to
-              stay in charge.
+              I work best with mid-size companies that have a lot of operations work and nobody
+              in-house for AI. If you&apos;re on your own, I can help you set up an assistant too.
             </p>
             <Link href="/library#work" className="ws-more">
               See examples of my work
