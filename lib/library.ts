@@ -6,8 +6,8 @@ export type Entry = { path: string; title: string; about: string };
 export const GUIDES: Entry[] = [
   {
     path: "/hope",
-    title: "You can't stop AI. You can still have hope.",
-    about: "Why I'm hopeful about AI, and three things anyone can try this week.",
+    title: "AI isn't going anywhere, but you can still have hope.",
+    about: "The bad, the good, and three small things anyone can try this week.",
   },
   {
     path: "/your-team-and-ai",

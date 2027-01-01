@@ -7,9 +7,9 @@ import EmailLink from "@/app/components/site/EmailLink";
 const HELLO = "Hi Drew, I'm thinking about help for my team. This is ";
 
 export const metadata: Metadata = {
-  title: "AI help for a team, one person at a time | World Shift Technologies",
+  title: "AI help for operations teams, one person at a time | World Shift Technologies",
   description:
-    "You choose who on your team should get help with AI. Drew meets with each of them, one at a time, and sets something up that fits how they work.",
+    "For mid-size companies with a lot of operations work and nobody in-house for AI. Drew Griffiths meets with each person you choose and sets up help that fits how they work.",
   alternates: { canonical: "/teams" },
 };
 
@@ -32,7 +32,7 @@ const FIT = [
   "Your days are full of operations work, and a lot of it lives in people's heads.",
   "Nobody on the team knows AI well, or it landed on someone who was already busy.",
   "You want to keep your people and help them get further.",
-  "You run an agency, or a company with a lot of moving parts. Much of my work has been there.",
+  "You're a mid-size company or an agency with a lot of moving parts. Much of my work has been there.",
 ];
 
 export default function TeamsPage() {
