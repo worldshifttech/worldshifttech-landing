@@ -30,15 +30,15 @@ export const TRUCKS: Truck[] = [
 ];
 
 export const STOCK: Stock[] = [
-  { id: "pots", name: "Terracotta pots, 12 inch", aisle: "B2", on: 18, perDay: 14, coming: 0 },
+  { id: "pots", name: "Terracotta pots, 12 inch", aisle: "Aisle B2", on: 18, perDay: 14, coming: 0 },
   { id: "mulch", name: "Cedar mulch", aisle: "Yard", on: 96, perDay: 40, coming: 0 },
-  { id: "seed", name: "Wildflower seed", aisle: "C1", on: 52, perDay: 18, coming: 0 },
-  { id: "planters", name: "Cedar planters", aisle: "B4", on: 33, perDay: 8, coming: 0 },
+  { id: "seed", name: "Wildflower seed", aisle: "Aisle C1", on: 52, perDay: 18, coming: 0 },
+  { id: "planters", name: "Cedar planters", aisle: "Aisle B4", on: 33, perDay: 8, coming: 0 },
   { id: "soil", name: "Potting soil", aisle: "Yard", on: 310, perDay: 62, coming: 0 },
-  { id: "feed", name: "Tomato feed", aisle: "A3", on: 120, perDay: 16, coming: 0 },
-  { id: "hose", name: "Garden hose, 50 foot", aisle: "D1", on: 74, perDay: 9, coming: 0 },
-  { id: "lights", name: "Path lights", aisle: "D3", on: 60, perDay: 6, coming: 0 },
-  { id: "gloves", name: "Work gloves", aisle: "A1", on: 140, perDay: 11, coming: 0 },
+  { id: "feed", name: "Tomato feed", aisle: "Aisle A3", on: 120, perDay: 16, coming: 0 },
+  { id: "hose", name: "Garden hose, 50 foot", aisle: "Aisle D1", on: 74, perDay: 9, coming: 0 },
+  { id: "lights", name: "Path lights", aisle: "Aisle D3", on: 60, perDay: 6, coming: 0 },
+  { id: "gloves", name: "Work gloves", aisle: "Aisle A1", on: 140, perDay: 11, coming: 0 },
 ];
 
 const line = (item: ItemId, qty: number): Line => ({ item, qty });

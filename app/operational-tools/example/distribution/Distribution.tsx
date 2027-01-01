@@ -246,7 +246,7 @@ function StockView({ state, run }: { state: State; run: Do }) {
       <ul className={s.stock}>
         {list.map((i) => (
           <li key={i.id}>
-            <div><strong>{i.name}</strong><small>Aisle {i.aisle}, {i.on} cases</small></div>
+            <div><strong>{i.name}</strong><small>{i.aisle}, {i.on} cases</small></div>
             <div className={s.left}>
               <b className={isLow(i) ? s.badtext : ""}>{days(i) < 1 ? "Less than a day" : plural(Math.floor(days(i)), "day")}</b>
               <Meter now={Math.min(days(i), 14)} of={14} over={isLow(i)} />
@@ -340,9 +340,9 @@ function Sheet({ state, order, run, close }: { state: State; order: Order; run: 
             const gap = missing.includes(l);
             return (
               <li key={l.item}>
-                <div><strong>{i.name}</strong><small>Aisle {i.aisle}</small></div>
+                <div><strong>{i.name}</strong><small>{i.aisle}</small></div>
                 <b>{l.qty}</b>
-                {gap && <em className={s.bad}>{i.on} on the shelf</em>}
+                {gap && <em className={s.bad}>Only {i.on} on the shelf</em>}
               </li>
             );
           })}

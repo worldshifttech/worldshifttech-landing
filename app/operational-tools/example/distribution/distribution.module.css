@@ -14,8 +14,8 @@
 
 .top { grid-column: 1 / -1; display: flex; align-items: center; gap: 18px; padding: 14px 22px; background: var(--green); color: #fff; }
 .top p { font-size: 15px; }
-.app .menu { min-height: 44px; padding: 6px 18px; border: 0; border-radius: 10px; background: #ffffff24; color: #fff; font-weight: 600; }
-.points { margin-left: auto !important; padding: 6px 16px !important; border-radius: 20px; background: var(--gold); color: var(--goldink); font-weight: 500; white-space: nowrap; }
+.app .menu { flex: none; min-height: 44px; padding: 6px 18px; border: 0; border-radius: 10px; background: #ffffff24; color: #fff; font-weight: 600; }
+.points { flex: none; margin-left: auto !important; padding: 6px 16px !important; border-radius: 20px; background: var(--gold); color: var(--goldink); font-weight: 500; white-space: nowrap; }
 .points b { display: inline-block; font-size: 19px; font-weight: 700; font-variant-numeric: tabular-nums; animation: pop .5s var(--ease); }
 
 .nav { display: grid; gap: 4px; align-content: start; padding: 18px 12px; background: #fff; }
@@ -156,15 +156,15 @@
 .note { padding: 12px 16px !important; border-radius: 12px; background: var(--pale); }
 .lines li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .lines b { margin-left: auto; font-size: 20px; font-weight: 600; }
-.lines .bad { flex-basis: 100%; margin: 0; }
+.lines .bad { margin: 0; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pair label { display: grid; gap: 4px; font-size: 15px; font-weight: 500; }
 
 /* What just happened, with a way back */
 .said { position: fixed; z-index: 60; left: 50%; bottom: 20px; width: max-content; max-width: calc(100vw - 24px); transform: translateX(-50%); }
 .said p { display: flex; align-items: center; gap: 14px; max-width: none; padding: 8px 10px 8px 20px; border-radius: 16px; background: #10271e; color: #fff; box-shadow: 0 8px 30px #0006; animation: arrive .3s var(--ease) both; }
-.said b { padding: 2px 11px; border-radius: 10px; background: var(--gold); color: var(--goldink); font-weight: 700; }
-.app .said button { min-height: 44px; padding: 6px 16px; border: 0; border-radius: 10px; background: #ffffff24; color: #fff; font-weight: 600; }
+.said b { flex: none; padding: 2px 11px; border-radius: 10px; background: var(--gold); color: var(--goldink); font-weight: 700; }
+.app .said button { flex: none; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 10px; background: #ffffff24; color: #fff; font-weight: 600; }
 .said .up { background: var(--gold); color: var(--goldink); font-size: 19px; font-weight: 600; animation: pop .7s var(--ease); }
 .said .up b { background: #fff; }
 .app .said .up button { background: var(--goldink); }
@@ -185,10 +185,10 @@
 @media (max-width: 720px) {
   .app { border-radius: 14px; }
   .top { gap: 12px; padding: 10px 12px; }
-  .app h2 { font-size: 18px; }
+  .app h2 { font-size: 17px; }
   .top p { font-size: 14px; }
-  .app .menu { padding: 6px 13px; }
-  .points { padding: 4px 11px !important; }
+  .app .menu { padding: 6px 12px; font-size: 15px; }
+  .points { padding: 4px 10px !important; }
   .points b { font-size: 16px; }
   .body { gap: 12px; padding: 12px 10px 84px; }
   .card { padding: 16px 14px; }
@@ -202,7 +202,8 @@
   .streak { grid-column: 1 / -1; }
   .needs li { flex-wrap: wrap; }
   .tabs { flex-wrap: wrap; }
-  .app .tabs button { padding: 8px 12px; }
+  .tabs { gap: 5px; }
+  .app .tabs button { padding: 8px 9px; font-size: 14px; }
   .app input[type="search"] { flex: 1 1 100%; }
   .orders thead { display: none; }
   .orders tr { display: grid; grid-template-columns: auto auto minmax(0, 1fr); gap: 4px 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
@@ -215,9 +216,16 @@
   .trucks { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .stock li { grid-template-columns: minmax(0, 1fr) auto; }
   .stock .left { grid-column: 1 / -1; grid-row: 2; }
+  .people li { position: relative; display: block; min-height: 68px; padding-left: 54px; }
+  .people .face { position: absolute; top: 12px; left: 0; }
+  .people strong, .people small { margin-right: 124px; }
+  .people li > button { position: absolute; top: 12px; right: 0; }
+  .people p { margin-top: 14px; }
   .cover { align-content: end; justify-content: stretch; }
   .sheet { width: 100vw; height: auto; max-height: 88dvh; padding: 20px 18px 26px; border-radius: 22px 22px 0 0; animation-name: arrive; }
-  .said { bottom: 12px; }
+  .said { bottom: 12px; width: calc(100vw - 24px); }
+  .said p { gap: 10px; padding-left: 16px; font-size: 15px !important; }
+  .said span { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   .app *, .app *::before, .app *::after { animation: none !important; transition: none !important; }

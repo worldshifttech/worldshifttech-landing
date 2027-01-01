@@ -124,7 +124,7 @@
   .entry { position: relative; min-height: 54px; gap: 10px; padding: 8px 12px; border-radius: 12px; background: #ffffff1f; font-size: 16px !important; line-height: 1.2; }
   .picked { background: #fff; transform: none; }
   .mark { width: 24px; height: 24px; }
-  .won { padding: 2px 8px; font-size: 13px; }
+  .won { position: absolute; top: -8px; right: 8px; padding: 2px 8px; font-size: 12px; }
   .stage { grid-template-columns: minmax(0, 1fr); }
   .panel { align-content: start; min-height: 380px; }
   .bar { flex-wrap: wrap; }
