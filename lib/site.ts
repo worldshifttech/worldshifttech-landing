@@ -25,6 +25,15 @@ export const site = {
   // Waits on Drew: does part of every project still go away, and to whom?
   // Write one sentence and it shows in the footer. Empty means nothing shows, in a draft too.
   giving: "",
+
+  // The AI news page (lib/news). Both switches wait on Drew's yes.
+  news: {
+    // false: the page shows the stories in lib/news/stories.ts. true: it reads the news tables in Supabase,
+    // once supabase/news.sql has been run.
+    fromDatabase: false,
+    // false: new stories wait in /admin/news until someone puts them on the page. true: the best go up by themselves.
+    postByItself: false,
+  },
 };
 
 export const showStarterFile = site.starterFile.confirmed || isDraft;

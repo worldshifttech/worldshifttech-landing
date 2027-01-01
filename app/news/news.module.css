@@ -1,0 +1,50 @@
+/* The news page. Colours and type come from app/components/site/site.css. */
+.filter { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 52px; }
+.filter button {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 20px;
+  border: 1.5px solid var(--soft); border-radius: 24px; background: none; color: var(--navy);
+  font: inherit; font-size: 16px; font-weight: 500; cursor: pointer;
+}
+.filter button:hover { background: var(--pale); }
+.filter button[aria-pressed="true"] { border-color: var(--teal); background: var(--pale); }
+
+/* Good is full, bad is an open ring, a bit of both is half. The words always say it too. */
+.mark { flex: none; width: 15px; height: 15px; border: 3px solid var(--teal); border-radius: 50%; }
+.mark[data-tone="good"] { background: var(--teal); }
+.mark[data-tone="bad"] { border-color: var(--navy); }
+.mark[data-tone="both"] { background: linear-gradient(90deg, var(--teal) 50%, transparent 50%); }
+
+.stories { display: grid; gap: 64px; }
+.story { display: grid; grid-template-columns: minmax(0, 0.34fr) minmax(0, 1fr); gap: 16px 48px; }
+.about { display: grid; gap: 2px; align-content: start; font-size: 16px; color: var(--quiet); }
+.about strong { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; font-weight: 600; color: var(--navy); }
+.words { display: grid; gap: 16px; justify-items: start; }
+.words h2 { max-width: 25em; font-size: clamp(22px, 2.1vw, 27px); font-weight: 500; line-height: 1.28; text-wrap: pretty; }
+.words h2 a { text-decoration: underline; text-decoration-color: var(--soft); text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+.words h2 a:hover { text-decoration-color: var(--teal); text-decoration-thickness: 3px; }
+.words blockquote { max-width: 60ch; }
+.words blockquote::before { content: "From the article"; display: block; margin-bottom: 2px; font-size: 14px; color: var(--quiet); }
+.note { padding: 14px 20px !important; border-radius: 16px; background: var(--pale); }
+.note strong { font-weight: 600; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 26px; max-width: none !important; }
+.links a:not(:first-child) { padding: 8px 0; text-underline-offset: 5px; }
+.spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The strongest recent story leads the page */
+.first h2 { max-width: 17em; font-size: clamp(28px, 3.6vw, 42px); font-weight: 300; line-height: 1.16; }
+.first h2 a { text-underline-offset: 8px; }
+.first blockquote { font-size: clamp(18px, 1.6vw, 21px); }
+
+.sources { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 48px; width: 100%; margin-top: 20px !important; }
+.sources h3 a { text-decoration: underline; text-decoration-color: var(--soft); text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+.sources h3 a:hover { text-decoration-color: var(--teal); }
+.sources p { margin-top: 4px; font-size: 16px; }
+
+@media (max-width: 820px) {
+  .filter { margin-bottom: 38px; }
+  .story { grid-template-columns: minmax(0, 1fr); }
+  .about { display: flex; flex-wrap: wrap; gap: 0 16px; }
+  .about strong { flex-basis: 100%; }
+  .stories { gap: 56px; }
+  .sources { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+}

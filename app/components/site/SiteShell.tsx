@@ -7,6 +7,7 @@ import "./site.css";
 const PAGES = [
   { href: "/teams", label: "For a team" },
   { href: "/hope", label: "Hope and AI" },
+  { href: "/news", label: "AI news" },
   { href: "/library", label: "Library" },
 ];
 

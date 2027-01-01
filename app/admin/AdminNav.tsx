@@ -14,6 +14,7 @@ import SignOutButton from "@/app/components/SignOutButton";
 const NAV_ITEMS = [
   { key: "dashboard", href: "/admin", label: "Dashboard" },
   { key: "knowledge-base", href: "/admin/knowledge-base", label: "Knowledge Base" },
+  { key: "news", href: "/admin/news", label: "AI News" },
 ] as const;
 
 export type AdminNavSection = (typeof NAV_ITEMS)[number]["key"];

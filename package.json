@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:news": "node --import ./scripts/checks/ts.mjs --test scripts/checks/news.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.90.0",

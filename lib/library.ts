@@ -10,6 +10,11 @@ export const GUIDES: Entry[] = [
     about: "The bad, the good, and three small things anyone can try this week.",
   },
   {
+    path: "/news",
+    title: "AI news, good and bad",
+    about: "Short excerpts from reporting I trust, with a link to each full article.",
+  },
+  {
     path: "/your-team-and-ai",
     title: "Don't replace your team with AI",
     about: "What your team has that AI doesn't, and how to work out how little AI you need.",

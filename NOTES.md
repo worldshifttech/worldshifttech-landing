@@ -1,4 +1,48 @@
-Last session: 93
+Last session: 94
+
+## Session 94 (January 1, 2027): AI news, good and bad, instead of a blog
+
+On the branch `claude/ai-news`. Not live: waits on Drew's yes.
+
+Ask (Drew, by voice): an AI news section "instead of a blog", with both good and bad news, framed around optimism,
+nothing sugarcoated, found by an automated system from reliable sources. First stage: an excerpt of each article and a
+link that opens it in a new tab. No duplicates. Later, as a second stage: Drew's own articles built from several stories.
+
+What changed
+- `/news`: the stories, how a story gets in, and the sources with why each is trusted. Added to the menu, the Library,
+  the sitemap and llms.txt. Until the database is on, the page reads `lib/news/stories.ts`: nine stories, each read in
+  full and then checked a second time against its article.
+- `lib/news/`: `sources.ts` (the only places stories can come from), `rules.ts` (gates, score, duplicates, balance, all
+  plain code), `feeds.ts` (feeds, articles, robots.txt), `model.ts` (the three AI calls), `run.ts` (one run), `store.ts`.
+- `/api/news/run` is what the scheduler opens. `/admin/news` is where Drew puts a story up or takes one down.
+- `npm run check:news`: 16 checks with no network and no AI. Not in CI yet.
+
+How a run works: read 11 feeds, drop what's already in, the AI picks up to 6, each article is read in full, one AI call
+writes the excerpt and one line, a separate call checks every claim, code checks the excerpt is word for word, scores
+the story out of 100 (evidence 30, source 20, how much it matters to visitors 25, fresh 15, honest about limits 10; 60 to
+get in), and saves it. Each run also goes back to the stories on the page: a changed or missing article comes down, and
+an outlet's correction shows.
+
+Switched off until Drew says yes, in this order
+1. Put `/news` live with the nine stories (merge this branch).
+2. Run `supabase/news.sql` (two new tables in the existing project, nothing existing changes), then load the nine.
+3. Check `CRON_SECRET` is still in Vercel. Set `site.news.fromDatabase` to true.
+4. Do one run by hand and read what it picked. The AI part has never run with a real key.
+5. Add the schedule to `vercel.json`: `{ "crons": [{ "path": "/api/news/run", "schedule": "0 13 * * 1-5" }] }`.
+6. Much later, if Drew wants it: `site.news.postByItself` to true.
+
+Cost: an estimate of $5 to $10 a month on the existing Anthropic key (about 22 runs at $0.28, Sonnet 5.6 at $2 and $10
+per million tokens, price page read January 1, 2027). Each run records its real cost. No new account or service.
+
+Team decisions
+- Strategist: sources that allow sharing, even though some famous names are out. CBS, STAT and MIT Technology Review
+  bar automated collecting in their terms. NPR and the Colorado Sun turn automated readers away. They can be asked.
+- CIO: one or two credited sentences and a link, never the whole article or its pictures. Several licences say
+  "noncommercial"; that covers republishing a whole story, and this page quotes. That reading isn't legal advice.
+- Content writer: good news carries what isn't settled yet, bad news carries what could help. That is where the hope is.
+- UX/UI: no article pictures. The good, bad and both counts are also the filter, so the balance is visible.
+- QA: the AI part is only proven with stand-ins. Step 4 is the real test.
+
 
 ## Session 93 (December 31, 2026): the example client dashboard plays like a small game
 
