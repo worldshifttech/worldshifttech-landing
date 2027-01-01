@@ -9,7 +9,7 @@
 
 CREATE TABLE IF NOT EXISTS news_stories (
   id            uuid PRIMARY KEY DEFAULT gen_random_uuid(),
-  url           text NOT NULL UNIQUE,                 -- cleaned address, so one article can't be added twice
+  url           text NOT NULL UNIQUE,                 -- the outlet's address, without tracking tags
   source_id     text NOT NULL,                        -- an id from lib/news/sources.ts
   headline      text NOT NULL,                        -- the outlet's own words
   author        text NOT NULL,

@@ -38,7 +38,7 @@ export const STORIES: Story[] = [
   },
   {
     id: "pantanal-listening-network",
-    url: "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife",
+    url: "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
     sourceId: "mongabay",
     headline: "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
     author: "Maxwell Radwin",
@@ -70,7 +70,7 @@ export const STORIES: Story[] = [
   },
   {
     id: "california-high-risk-ai-reports",
-    url: "https://calmatters.org/economy/technology/2026/12/california-lawmakers-to-probe-risky-ai",
+    url: "https://calmatters.org/economy/technology/2026/12/california-lawmakers-to-probe-risky-ai/",
     sourceId: "calmatters",
     headline: "State agencies didn’t report their use of high-risk AI, and now lawmakers want answers",
     author: "Khari Johnson",
@@ -86,7 +86,7 @@ export const STORIES: Story[] = [
   },
   {
     id: "colorado-data-center-poll",
-    url: "https://coloradonewsline.com/2026/12/23/poll-shows-low-support-for-tax-breaks-on-colorado-data-center-development",
+    url: "https://coloradonewsline.com/2026/12/23/poll-shows-low-support-for-tax-breaks-on-colorado-data-center-development/",
     sourceId: "colorado-newsline",
     headline: "Poll shows low support for tax breaks on Colorado data center development",
     author: "Sara Wilson",
@@ -119,7 +119,7 @@ export const STORIES: Story[] = [
   },
   {
     id: "nyc-ai-literacy-classes",
-    url: "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training",
+    url: "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
     sourceId: "chalkbeat",
     headline: "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
     author: "Amy Zimmer",
@@ -135,7 +135,7 @@ export const STORIES: Story[] = [
   },
   {
     id: "states-cyberattacks-ai",
-    url: "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis",
+    url: "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/",
     sourceId: "stateline",
     headline: "Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis",
     author: "Alex Brown",

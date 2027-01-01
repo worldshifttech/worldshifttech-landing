@@ -3,7 +3,7 @@
 
 import { articleText, correctionIn, type FeedItem, type Fetcher, htmlToText, mayRead, mentionsAi, PageError, parseFeed } from "./feeds";
 import type { Model } from "./model";
-import { cleanUrl, daysBetween, gateProblems, isWordForWord, LIMITS, obviousRepeat, overlap, pickBalanced, score } from "./rules";
+import { daysBetween, gateProblems, isWordForWord, LIMITS, linkUrl, obviousRepeat, overlap, pickBalanced, score } from "./rules";
 import { type Source } from "./sources";
 import type { Draft, Story } from "./types";
 
@@ -152,7 +152,7 @@ async function readArticle(lead: FeedItem, source: Source, get: Fetcher): Promis
 
 function toStory(lead: FeedItem, draft: Draft, article: string, points: number): NewStory {
   return {
-    url: cleanUrl(lead.url),
+    url: linkUrl(lead.url),
     sourceId: lead.sourceId,
     headline: lead.headline,
     author: lead.author,

@@ -95,7 +95,15 @@ export function score(ratings: Ratings, sourceStanding: number, publishedOn: str
 
 /* ---------- The same news twice ---------- */
 
-// One address, however it was shared.
+// The address we link to: the outlet's own, without tracking tags.
+export function linkUrl(raw: string): string {
+  const url = new URL(raw);
+  url.hash = "";
+  url.search = "";
+  return url.toString();
+}
+
+// The same address however it was written. Only for comparing, never for linking.
 export function cleanUrl(raw: string): string {
   const url = new URL(raw);
   url.hash = "";

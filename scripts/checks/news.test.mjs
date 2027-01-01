@@ -23,7 +23,7 @@ test("every story on the page follows the rules", () => {
     assert.ok(R.wordCount(s.note) <= 30, `${s.id} note is ${R.wordCount(s.note)} words`);
     assert.ok(!/[—–!]/.test(s.note), `${s.id} note`);
     assert.ok(s.author && s.headline && s.event, s.id);
-    assert.equal(R.cleanUrl(s.url).replace("://www.", "://"), R.cleanUrl(s.url));
+    assert.equal(R.linkUrl(s.url), s.url);
     assert.ok(R.score(s.ratings, source.standing, s.publishedOn, "2027-01-01") >= R.LIMITS.minScore, `${s.id} score`);
     assert.ok(!ids.has(s.id));
     ids.add(s.id);
