@@ -11,7 +11,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://worldshifttech.com"),
-  title: "World Shift Technologies | Learn to work with AI, one-on-one",
+  title: "One-on-one help with AI | Drew Griffiths, World Shift Technologies",
   description:
     "Drew Griffiths sits down with people one-on-one and helps them set up their own AI assistant. For one person, or a whole team, one at a time. Denver, Colorado.",
   icons: {

@@ -96,6 +96,7 @@
 .ws-half:first-child { padding-left: max(24px, calc((200% - 1180px) / 2 + 24px)); }
 .ws-quote blockquote { max-width: 27em; font-size: clamp(24px, 3vw, 34px); font-weight: 300; line-height: 1.38; }
 .ws-about .ws-split, .ws-tops { align-items: start; }
+.ws-tops p a { text-decoration: underline; text-underline-offset: 4px; }
 .ws-talk { background: var(--teal); color: #fff; }
 .ws-ways { display: flex; flex-wrap: wrap; gap: 2px 26px; }
 .ws-ways a { padding: 9px 0; font-weight: 500; text-decoration: underline; text-underline-offset: 5px; }

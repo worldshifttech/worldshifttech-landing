@@ -62,6 +62,9 @@ email or the booking page, and the saved contact has no number. Don't put a numb
 The NFC card opens a private page instead (`app/c/[code]`, `lib/card.ts`): people Drew meets in person still get the
 number. Its address is not written down in this repository, and neither is the number.
 
+New homepage headline, opening and hope page wording (December 31, 2026) after Drew found "Learn to work with AI"
+generic and the hope page too melancholy. Drew's settled pitch is unchanged. The two claims of harm on /hope link to their sources.
+
 Still off: the starter file (`starterFile.confirmed` in `lib/site.ts`), the giving line (`giving`).
 Way back: `git revert -m 1 efca238` on `main`, or roll back in Vercel.
 

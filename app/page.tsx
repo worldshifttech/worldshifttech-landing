@@ -39,8 +39,12 @@ export default function Home() {
       <section className="ws-hero">
         <div className="ws-herotext">
           <h1>
-            Learn to work with AI, <span className="ws-keep">one-on-one.</span>
+            Let&apos;s get some good <span className="ws-keep">out of AI.</span>
           </h1>
+          <p>
+            You don&apos;t have to love AI to work with it. I&apos;ll help you use it in a way
+            that&apos;s good for you and the people around you.
+          </p>
           <p>{PITCH}</p>
           <div className="ws-actions">
             <a href={site.calendar} target="_blank" rel="noopener noreferrer" className="ws-btn">
@@ -121,8 +125,8 @@ export default function Home() {
             in building things that help enhance and support the mind.
           </blockquote>
           <p>
-            AI is replacing people in some places. I want to help bring people up with it, so it
-            doesn&apos;t replace them.
+            AI has done some bad, and it isn&apos;t going anywhere. I still have hope, because it can
+            do a lot of good too. I&apos;m going to see that the good outshines the bad.
           </p>
           <Link href="/hope" className="ws-more">
             Read about hope and AI, with three things to try

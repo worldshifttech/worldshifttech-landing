@@ -5,16 +5,16 @@ import StartConversation from "@/app/components/site/StartConversation";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "You can't stop AI. You can still have hope. | World Shift Technologies",
+  title: "AI isn't going anywhere, but you can still have hope | World Shift Technologies",
   description:
-    "Why Drew Griffiths is hopeful about AI, and three things anyone can try this week to use it and stay in charge.",
+    "If AI worries you, start here. Drew Griffiths on the bad, the good, and three small things anyone can try this week.",
   alternates: { canonical: "/hope" },
 };
 
 const TRIES = [
   {
     title: "Let it interview you",
-    why: "Most people start by asking AI for something. Start by letting it learn how you do the work.",
+    why: "It's easy to start by asking AI for something. Try letting it learn how you do the work first.",
     words:
       "I'm going to tell you about one task I do every week. Ask me questions, one at a time, until you understand how I do it. Then tell me which part you could help with and which part should stay with me.",
   },
@@ -36,10 +36,11 @@ export default function HopePage() {
     <SiteShell hello="Hi Drew, I read your page about hope and AI. This is ">
       <section className="ws-lead">
         <div className="ws-wrap ws-stack">
-          <h1>You can&apos;t stop AI. You can still have hope.</h1>
+          <h1>AI isn&apos;t going anywhere, but you can still have hope.</h1>
           <p>
-            I teach people to work with AI, and I want that to be for everybody: business owners,
-            teams, and people who are just trying to keep up.
+            AI has done some bad things. It can do a lot of good, too, and I&apos;m going to see that
+            the good outshines the bad. I do that by teaching people to use it in a way that helps
+            them.
           </p>
         </div>
       </section>
@@ -47,14 +48,27 @@ export default function HopePage() {
       <section className="ws-white" aria-label="Why I'm hopeful">
         <div className="ws-wrap ws-split ws-tops">
           <div className="ws-stack">
-            <h2>What worries me</h2>
+            <h2>Some of it is bad</h2>
             <p>
-              AI is replacing people. I don&apos;t think it helps to pretend it isn&apos;t. When
-              nobody shows you how to use it, it feels like something that&apos;s being done to you.
+              Companies have{" "}
+              <a href="https://www.cbsnews.com/news/ai-layoffs-job-cuts-challenger-report-april-2026/">
+                named AI as a reason for cutting jobs
+              </a>
+              . Authors{" "}
+              <a href="https://abcnews.com/Technology/wireStory/judge-approves-15b-anthropic-settlement-pirated-books-train-134949964">
+                sued after pirated copies of their books
+              </a>{" "}
+              were used to train it.
             </p>
+            <p>If you&apos;d rather not touch it, I understand why.</p>
           </div>
           <div className="ws-stack">
-            <h2>What gives me hope</h2>
+            <h2>There&apos;s good in it, too</h2>
+            <p>
+              It can help you start the email you&apos;ve been putting off, or put a confusing letter
+              into plain words. It can keep track of the small things, so you don&apos;t have to carry
+              them in your head.
+            </p>
             <p>
               It could help us live the life we want to live, and be passionate about the things we
               want to be passionate about.
@@ -67,9 +81,20 @@ export default function HopePage() {
         </div>
       </section>
 
+      <section className="ws-about" aria-labelledby="how-title">
+        <div className="ws-wrap ws-split ws-tops">
+          <h2 id="how-title">How I use it with people</h2>
+          <ul className="ws-fit">
+            <li>You make the calls. It can write the reply, and you decide whether to send it.</li>
+            <li>We use as little as the job needs. Some jobs don&apos;t need AI at all.</li>
+            <li>It helps people with their work. It&apos;s not there to automate anyone out.</li>
+          </ul>
+        </div>
+      </section>
+
       <section className="ws-soft" aria-labelledby="try-title">
         <div className="ws-wrap ws-stack">
-          <h2 id="try-title">Three things to try this week</h2>
+          <h2 id="try-title">Three small things to try this week</h2>
           <p>
             Copy the words into any AI chat you already have. Leave out passwords and anything
             private about other people.
@@ -90,7 +115,7 @@ export default function HopePage() {
       <section className="ws-about" aria-labelledby="share-title">
         <div className="ws-wrap ws-stack">
           <h2 id="share-title">Know someone who&apos;s worried about AI?</h2>
-          <p>Send them this page. Then tell me what they said.</p>
+          <p>Send them this page. If they want to talk about it, I&apos;d like to hear from them.</p>
           <CopyButton text={`${site.url}/hope`} label="Copy the link" done="Link copied." />
         </div>
       </section>
