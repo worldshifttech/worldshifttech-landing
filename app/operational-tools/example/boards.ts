@@ -225,7 +225,7 @@ export const BOARDS: Board[] = [
         title: "The dentist can't print",
         found: "It started after last night's update. Two other offices had this in the fall, and Ray fixed both.",
         usual: 50,
-        spot: [17, 22],
+        spot: [23, 18],
         choices: [
           { label: "Ask Ray", after: "Ray had it working in one call, and wrote down how." },
           { label: "Undo last night's update", after: "They're printing. The update can go back on Sunday, when they're closed." },
@@ -235,7 +235,7 @@ export const BOARDS: Board[] = [
         title: "A backup didn't finish",
         found: "The law office's backup stopped at 2 AM because the drive is full. Nothing is lost.",
         usual: 30,
-        spot: [83, 22],
+        spot: [89, 18],
         choices: [
           { label: "Add more space", after: "It's running again. Next time you'll hear before it's full." },
           { label: "Call them first", after: "They were glad to hear it from you. It's running again." },
@@ -246,7 +246,7 @@ export const BOARDS: Board[] = [
         found: "Someone signed in to a teacher's account from another state.",
         unsure: "It could be the teacher, traveling. I can't tell, so I haven't locked anything.",
         usual: 40,
-        spot: [83, 67],
+        spot: [89, 71],
         choices: [
           { label: "Call the teacher", after: "It was the teacher, visiting family. Nobody got locked out." },
           { label: "Lock it, then call", after: "It was the teacher, visiting family, who says thanks for being careful." },

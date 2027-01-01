@@ -164,7 +164,7 @@ function Game({ board, done, onDone, onMenu, onMake, onAgain }: {
         <div className={s.view}>
           <Art board={board.id} done={done} label={`${board.picture}. ${3 - left} of 3 settled.`} tag="play" />
           {board.items.map((it, i) =>
-            done[i] ? (
+            done[i] ? left > 0 && (
               <span key={it.title} className={`${s.spot} ${s.settled}`} style={{ left: `${it.spot[0]}%`, top: `${it.spot[1]}%` }} aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="m5 13 5 5 9-11" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
               </span>
