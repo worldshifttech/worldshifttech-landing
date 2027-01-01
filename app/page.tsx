@@ -4,7 +4,7 @@ import Link from "next/link";
 import SiteShell from "@/app/components/site/SiteShell";
 import StartConversation from "@/app/components/site/StartConversation";
 import EmailLink from "@/app/components/site/EmailLink";
-import { HEADLINE, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -38,7 +38,11 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FACTS) }} />
       <section className="ws-hero">
         <div className="ws-herotext">
-          <h1>{HEADLINE}</h1>
+          <h1>
+            {/* The same words as HEADLINE, with "human-first" kept on one line. */}
+            I help teams build good AI practices, with a <span className="ws-keep">human-first</span>{" "}
+            approach.
+          </h1>
           <p>
             AI isn&apos;t going anywhere, and nobody can turn it off. What you can do is build on
             what you&apos;re already good at, so you can keep up and be part of a world that uses AI
@@ -64,21 +68,26 @@ export default function Home() {
           <h2 id="practices-title">What good practices look like</h2>
           <ul className="ws-fit">
             <li>
-              <strong>Start with the work.</strong> We look at what fills your team&apos;s day before
+              <strong>Start with the work.</strong>{" "}
+              We look at what fills your team&apos;s day before
               we pick a tool.
             </li>
             <li>
-              <strong>Use as little as the job needs.</strong> Some jobs don&apos;t need AI at all.
+              <strong>Use as little as the job needs.</strong>{" "}
+              Some jobs don&apos;t need AI at all.
             </li>
             <li>
-              <strong>People make the calls.</strong> AI can write the draft. Someone on your team
+              <strong>People make the calls.</strong>{" "}
+              AI can write the draft. Someone on your team
               decides what happens to it.
             </li>
             <li>
-              <strong>Check what it tells you.</strong> AI can sound certain and be wrong.
+              <strong>Check what it tells you.</strong>{" "}
+              AI can sound certain and be wrong.
             </li>
             <li>
-              <strong>Take it a little at a time.</strong> The tools will change again, and your team
+              <strong>Take it a little at a time.</strong>{" "}
+              The tools will change again, and your team
               will be able to tell which changes matter.
             </li>
           </ul>
