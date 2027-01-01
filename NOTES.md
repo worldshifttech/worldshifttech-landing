@@ -33,6 +33,9 @@ every internal link followed. Not yet tried on a real phone: Save my contact and
 December 31, 2026: Drew asked for their phone number to come off the site. Buttons that opened a text now open an
 email or the booking page, and the saved contact has no number. Don't put a number back in this public repository.
 
+The NFC card opens a private page instead (`app/c/[code]`, `lib/card.ts`): people Drew meets in person still get the
+number. Its address is not written down in this repository, and neither is the number.
+
 Still off: the starter file (`starterFile.confirmed` in `lib/site.ts`), the giving line (`giving`).
 Way back: `git revert -m 1 efca238` on `main`, or roll back in Vercel.
 
