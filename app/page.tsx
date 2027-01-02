@@ -44,9 +44,8 @@ export default function Home() {
             approach.
           </h1>
           <p>
-            AI isn&apos;t going anywhere, and nobody can turn it off. What you can do is build on
-            what you&apos;re already good at, so you can keep up and be part of a world that uses AI
-            every day.
+            AI isn&apos;t going away. I educate people on the good and the bad, so they feel confident
+            living and working with it.
           </p>
           <div className="ws-actions">
             <a href={site.calendar} target="_blank" rel="noopener noreferrer" className="ws-btn">
@@ -60,6 +59,16 @@ export default function Home() {
         <div className="ws-face">
           <Image src="/Drew_Headshot.jpg" alt="Drew Griffiths, smiling, in a dark flat cap" width={829} height={829} priority />
           <p className="ws-bubble ws-theirs">Hi, I&apos;m Drew. What fills up your team&apos;s week?</p>
+        </div>
+      </section>
+
+      <section className="ws-white" aria-labelledby="managed-title">
+        <div className="ws-wrap ws-split ws-tops">
+          <h2 id="managed-title">Managed services, in plain words</h2>
+          <p>
+            Once your team is set up, I can take on part of your everyday work, like running
+            projects, looking after accounts, or being the extra eyes your operations need.
+          </p>
         </div>
       </section>
 
@@ -83,12 +92,11 @@ export default function Home() {
             </li>
             <li>
               <strong>Check what it tells you.</strong>{" "}
-              AI can sound certain and be wrong.
+              AI makes mistakes, so someone gives its work a second look.
             </li>
             <li>
               <strong>Take it a little at a time.</strong>{" "}
-              The tools will change again, and your team
-              will be able to tell which changes matter.
+              Get comfortable with one thing, then add the next.
             </li>
           </ul>
         </div>

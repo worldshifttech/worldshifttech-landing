@@ -61,8 +61,8 @@ export default function HopePage() {
               were used to train it.
             </p>
             <p>
-              If you&apos;d rather not touch it, I understand why. It will still be around, and you
-              deserve a say in how it&apos;s used. Building up what you know gives you one.
+              If you&apos;d rather not touch it, I understand why. You still deserve a
+              say in how it&apos;s used, and knowing more about it helps you have one.
             </p>
           </div>
           <div className="ws-stack">
