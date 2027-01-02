@@ -2,8 +2,8 @@ import { site } from "@/lib/site";
 import EmailLink from "./EmailLink";
 
 const OPENERS = [
+  "Hi Drew, I'd like good AI practices for my team.",
   "Hi Drew, I'd like to set up my own AI assistant.",
-  "Hi Drew, I'm thinking about help for my team.",
   "Hi Drew, I have an idea for a small tool.",
   "Hi Drew, I'm not sure how I feel about AI yet. Can we talk?",
 ];

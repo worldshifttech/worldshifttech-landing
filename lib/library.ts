@@ -19,8 +19,8 @@ export const GUIDES: Entry[] = [
 export const SERVICES: Entry[] = [
   {
     path: "/teams",
-    title: "Help for a team, one person at a time",
-    about: "You choose who should get help. I meet with each of them and we build a Team Brain you all share.",
+    title: "Good AI practices for your whole team",
+    about: "You choose who should get help first. I sit down with each of them, and we build a Team Brain you all share.",
   },
   {
     path: "/clickup",

@@ -7,7 +7,7 @@ import EmailLink from "@/app/components/site/EmailLink";
 const HELLO = "Hi Drew, I'm thinking about help for my team. This is ";
 
 export const metadata: Metadata = {
-  title: "AI help for operations teams, one person at a time | World Shift Technologies",
+  title: "Good AI practices for operations teams | World Shift Technologies",
   description:
     "For mid-size companies with a lot of operations work and nobody in-house for AI. Drew Griffiths meets with each person you choose and sets up help that fits how they work.",
   alternates: { canonical: "/teams" },
@@ -40,10 +40,10 @@ export default function TeamsPage() {
     <SiteShell hello={HELLO}>
       <section className="ws-lead">
         <div className="ws-wrap ws-stack">
-          <h1>A whole team, one person at a time.</h1>
+          <h1>Good AI practices for your whole team.</h1>
           <p>
-            You choose who on your team should get help. I meet with each of them, and we set
-            something up that fits how they work.
+            You choose who should get help first. I sit down with each of them, and we set up
+            something that fits how they work.
           </p>
           <div className="ws-actions">
             <EmailLink message={HELLO} className="ws-btn ws-light">

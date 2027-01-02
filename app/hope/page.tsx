@@ -39,8 +39,8 @@ export default function HopePage() {
           <h1>AI isn&apos;t going anywhere, but you can still have hope.</h1>
           <p>
             AI has done some bad things. It can do a lot of good, too, and I&apos;m going to see that
-            the good outshines the bad. I do that by teaching people to use it in a way that helps
-            them.
+            the good outshines the bad. I do that by helping people and teams build good AI
+            practices, where people come first.
           </p>
         </div>
       </section>
@@ -60,7 +60,10 @@ export default function HopePage() {
               </a>{" "}
               were used to train it.
             </p>
-            <p>If you&apos;d rather not touch it, I understand why.</p>
+            <p>
+              If you&apos;d rather not touch it, I understand why. You still deserve a
+              say in how it&apos;s used, and knowing more about it helps you have one.
+            </p>
           </div>
           <div className="ws-stack">
             <h2>There&apos;s good in it, too</h2>
@@ -75,7 +78,7 @@ export default function HopePage() {
             </p>
             <p>
               That part doesn&apos;t happen by itself. People have to come up with it. So I sit down
-              with one person at a time and help them make it theirs.
+              with people and help them make it theirs.
             </p>
           </div>
         </div>

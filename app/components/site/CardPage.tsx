@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import EmailLink from "./EmailLink";
 import TextLink from "./TextLink";
-import { isDraft, PITCH, showStarterFile, site } from "@/lib/site";
+import { HEADLINE, isDraft, PITCH, showStarterFile, site } from "@/lib/site";
 import "./site.css";
 
 const HELLO = showStarterFile
@@ -37,6 +37,7 @@ export default function CardPage({
         </div>
 
         <section>
+          <p>{HEADLINE}</p>
           <p>{PITCH}</p>
           <a href={contactHref} className="ws-btn">
             Save my contact
@@ -86,7 +87,7 @@ export default function CardPage({
           <p>
             {showStarterFile
               ? `The file gets you started. When you want it shaped around your work, or want the same for people on your team, ${phone ? "text" : "email"} me.`
-              : `When you want your own assistant, shaped around your work, or want the same for people on your team, ${phone ? "text" : "email"} me.`}
+              : `When you want help for your team, or an assistant of your own, ${phone ? "text" : "email"} me.`}
           </p>
           <p className="ws-number">
             {phone ? phone.shown : <a href={`mailto:${site.email}`}>{site.email}</a>}

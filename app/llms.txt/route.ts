@@ -10,11 +10,11 @@ const list = (entries: Entry[]) =>
 export function GET() {
   const text = `# World Shift Technologies
 
-> Drew Griffiths teaches people and teams to work with AI, one-on-one, from Denver, Colorado.
+> Drew Griffiths helps teams build good AI practices, with a human-first approach. Based in Denver, Colorado.
 
 In Drew's words: "${PITCH}"
 
-What Drew sets up: a personal AI assistant, a Team Brain (one place where a team's work, how-tos and decisions live, so people and their AI can both find them), and small custom apps and connections between tools.
+What Drew sets up: an AI assistant for each person, a Team Brain (one place where a team's work, how-tos and decisions live, so people and their AI can both find them), and small custom apps and connections between tools.
 
 Reach Drew: email ${site.email}, or LinkedIn ${site.linkedin}
 

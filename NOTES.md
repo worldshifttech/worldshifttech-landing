@@ -66,6 +66,9 @@ number. Its address is not written down in this repository, and neither is the n
 New homepage headline, opening and hope page wording (December 31, 2026) after Drew found "Learn to work with AI"
 generic and the hope page too melancholy. Drew's settled pitch is unchanged. The two claims of harm on /hope link to their sources.
 
+January 1, 2027 (branch `claude/human-first-words`): Drew chose the headline "I help teams build good AI practices, with a
+human-first approach." The homepage, team, hope, library and card pages now speak to teams, and "one-on-one" is out of the writing.
+
 Still off: the starter file (`starterFile.confirmed` in `lib/site.ts`), the giving line (`giving`).
 Way back: `git revert -m 1 efca238` on `main`, or roll back in Vercel.
 
